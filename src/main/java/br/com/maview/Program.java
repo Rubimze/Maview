@@ -1,5 +1,7 @@
 package br.com.maview;
 import br.com.maview.calculos.CalculadoraDeTempo;
+import br.com.maview.calculos.FiltroRecomendacao;
+import br.com.maview.model.Episodio;
 import br.com.maview.model.Filme;
 import br.com.maview.model.Serie;
 
@@ -33,5 +35,15 @@ public class Program {
             calculadora.inclui(serie);
 
             System.out.println("Tempo total: " + calculadora.getTempoTotal());
+
+            Episodio primeiro = new Episodio();
+            primeiro.setNumero(1);
+            primeiro.setSerie(serie);
+            primeiro.setTotalVisualizacoes(300);
+
+            FiltroRecomendacao filtro = new FiltroRecomendacao();
+            filtro.filtrar(favorito);
+            filtro.filtrar(outro);
+            filtro.filtrar(primeiro);
     }
 }
