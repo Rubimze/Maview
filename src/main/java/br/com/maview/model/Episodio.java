@@ -2,14 +2,19 @@ package br.com.maview.model;
 
 import br.com.maview.calculos.Classificavel;
 
-public class Episodio  implements Classificavel {
+public class Episodio implements Classificavel {
 
-    private int totalVisualizacoes;
     private int numero;
+    private String nome;
     private Serie serie;
+    private int totalVisualizacoes;
 
     public int getTotalVisualizacoes() {
         return totalVisualizacoes;
+    }
+
+    public void setTotalVisualizacoes(int totalVisualizacoes) {
+        this.totalVisualizacoes = totalVisualizacoes;
     }
 
     public int getNumero() {
@@ -20,6 +25,14 @@ public class Episodio  implements Classificavel {
         this.numero = numero;
     }
 
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
     public Serie getSerie() {
         return serie;
     }
@@ -28,17 +41,12 @@ public class Episodio  implements Classificavel {
         this.serie = serie;
     }
 
-    public void setTotalVisualizacoes(int totalVisualizacoes) {
-        this.totalVisualizacoes = totalVisualizacoes;
-    }
-
-
     @Override
     public int getClassificacao() {
         if (totalVisualizacoes > 100) {
             return 4;
         } else {
-          return 2;
+            return 2;
         }
     }
 }

@@ -2,7 +2,7 @@ package br.com.maview.model;
 
 import br.com.maview.calculos.Classificavel;
 
-public class Filme extends Titulo implements Classificavel {
+    public class Filme extends Titulo implements Classificavel {
 
     private String diretor;
 

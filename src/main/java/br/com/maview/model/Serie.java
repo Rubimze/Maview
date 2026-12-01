@@ -1,6 +1,6 @@
 package br.com.maview.model;
 
-public class Serie extends Titulo{
+public class Serie extends Titulo {
 
     private int temporadas;
     private boolean ativa;
@@ -40,7 +40,7 @@ public class Serie extends Titulo{
     }
 
     @Override
-    public int getDuracaoEmMinutos(){
+    public int getDuracaoEmMinutos() {
         return temporadas * episodiosPorTemporada * minutosPorEpisodio;
     }
 }

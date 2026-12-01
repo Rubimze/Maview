@@ -2,12 +2,13 @@ package br.com.maview.calculos;
 
 public class FiltroRecomendacao {
 
-    //Recebe qualquer objeto que implementa Classificavel
-    public void filtrar(Classificavel classificavel) {
+    private String recomendacao;
+
+    public void filtra(Classificavel classificavel) {
         if (classificavel.getClassificacao() >= 4) {
-            System.out.println("Está entre os preferidos no momento");
+            System.out.println("Está entre os preferidos do momento");
         } else if (classificavel.getClassificacao() >= 2) {
-            System.out.println("Muito bem avaliado no momento");
+            System.out.println("Muito bem avaliado no momento!");
         } else {
             System.out.println("Coloque na sua lista para assistir depois");
         }
