@@ -4,7 +4,11 @@ import br.com.maview.calculos.Classificavel;
 
     public class Filme extends Titulo implements Classificavel {
 
-    private String diretor;
+        public Filme(String nome, int anoDeLancamento) {
+            super(nome, anoDeLancamento);
+        }
+
+        private String diretor;
 
     public String getDiretor() {
         return diretor;
